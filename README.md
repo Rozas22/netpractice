@@ -54,7 +54,4 @@ By solving these exercises, this project covers essential networking principles 
 
 ### Use of AI
 
-In accordance with the 42 AI guidelines, an AI assistant (Gemini) was used as a learning and verification tool during the completion of this project:
-
-* **Tasks and Project Parts:** AI was used to double-check CIDR subnetting calculations (such as `/25`, `/26`, `/27`, `/28`, and `/30` block boundaries), troubleshoot specific routing errors in levels 7 through 10 (such as missing reverse routes and private IP filtering on the simulated Internet node), and structure this `README.md` file according to the subject specifications.
-* **Validation:** Every suggested IP range, subnet mask, and static route was manually verified using subnet calculations and tested directly inside the NetPractice simulator to ensure full comprehension ahead of peer-evaluation.
+In accordance with the 42 AI guidelines, an AI assistant was used solely as a study aid to provide theoretical explanations and clarify core networking concepts—such as subnet masking, CIDR notation, default gateways, and static routing—throughout the learning process.

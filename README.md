@@ -49,11 +49,8 @@ By solving these exercises, this project covers essential networking principles 
 
 ### Classic References
 
-* [RFC 791 — Internet Protocol (IPv4 Specification)](https://datatracker.ietf.org/doc/html/rfc791)
-* [RFC 1918 — Address Allocation for Private Internets](https://datatracker.ietf.org/doc/html/rfc1918)
-* [RFC 4632 — Classless Inter-domain Routing (CIDR)](https://datatracker.ietf.org/doc/html/rfc4632)
-* [Cloudflare Learning Center — What is a Subnet? / What is Routing?](https://www.cloudflare.com/learning/network-layer/what-is-a-subnet/)
-* [Beej's Guide to Network Concepts](https://beej.us/guide/bgnet0/)
+* [Youtube - Netpractice 42 - IPs, Routers, Tablas de Rutas y Trazas](https://www.youtube.com/watch?v=pwjAyiscts8)
+* [Gitlab - 42 NetPractice](https://42-fran-byte-f94097.gitlab.io/docs/netpractice/netpractice/#/)
 
 ### Use of AI
 
